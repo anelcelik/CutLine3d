@@ -1,9 +1,8 @@
 <p align="center">
-  <a href="https://3dprinting.celikovic.xyz"><img src="docs/media/banner.png" alt="Cutline: split big 3D prints into parts and add joints that actually fit" width="100%"></a>
+  <img src="docs/media/banner.png" alt="Cutline: split big 3D prints into parts and add joints that actually fit" width="100%">
 </p>
 
 <p align="center">
-  <a href="https://3dprinting.celikovic.xyz"><img alt="Try it live" src="https://img.shields.io/badge/try_it-live-f2c43d?style=for-the-badge&labelColor=1b2a23"></a>
   <img alt="Runs in your browser" src="https://img.shields.io/badge/runs_in-your_browser-2f5d4e?style=for-the-badge&labelColor=1b2a23">
   <img alt="Nothing is uploaded" src="https://img.shields.io/badge/uploads-none-2c7a50?style=for-the-badge&labelColor=1b2a23">
   <a href="LICENSE"><img alt="MIT license" src="https://img.shields.io/badge/license-MIT-78aee0?style=for-the-badge&labelColor=1b2a23"></a>
@@ -15,7 +14,7 @@
 
 Cutline cuts a model that's too big for your printer (or just awkward to print) into pieces. It adds a joint so the pieces fit back together, then gives you print-ready files. Everything runs on your own device. Your files are never uploaded anywhere.
 
-**Try it:** https://3dprinting.celikovic.xyz
+**Try it:** download [`index.html`](index.html) and open it in your browser. There is nothing to install.
 
 <p align="center">
   <img src="docs/media/demo.webp" alt="Dropping a 342 mm rocket onto Cutline, cutting it to fit a 256 mm bed, adding a thread joint, splitting it, playing the assembly animation and downloading the parts" width="100%">
